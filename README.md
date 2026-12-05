@@ -1,12 +1,20 @@
 # 8031 Computer
 
-8031 Kit Computer - VCF Southwest 
+8031 Kit Computer - VCF Southwest June 2023
+
+## 8031 Computer Kit  
+
+The Kit is available from  
+
+https://www.arcadecomponents.com/catalog/item/9157189/10519827.htm  
 
 ### All the components are available from
 
 https://www.arcadecomponents.com/index.html
 
-### All the Firmware available from
+### All the user manual and Firmware available from  
+
+https://www.arcadecomponents.com/f/8031_kit_instructions.pdf  
 
 https://github.com/channelmaniac/VCF_8031
 
@@ -24,7 +32,23 @@ A51 runs on DOSBox 0.74-3 on Windows 11 machine  without any issues.
 
 ### FIRMWARE
 
-BASIC-52 extension command "CAMEL" located at 2000H. So offset required for loading the firmware before programming the EPROM.
+BASIC-52 extension command "CAMEL" located starting from 2000H. So offset required for loading the firmware before programming the EPROM.
 
-CamelForth located at A000H and apply offset for programming.
+CamelForth located at A000H and apply offset for programming.  
 
+### RESULTs  
+
+The 8031 computer kit works well with BASIC-52 Ver.1.2a  
+
+To RUN CAMEL FORTH just type >**CAMEL** from BASIC-52 command prompt  
+We can also type **camel** or type **camelforth** to start FORTH  
+
+>**CAMEL**  
+8051 CamelForth v1.6  18 Aug 1999  
+123 456 + . 579 ok  
+456 123 - . 333 ok  
+512 2 / . 256 ok  
+4 128 * . 512 ok  
+85 170 XOR . 255 ok  
+1 8 LSHIFT . 256 ok  
+8192 8 RSHIFT . 32 ok  
